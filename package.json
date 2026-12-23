@@ -1,0 +1,34 @@
+{
+  "name": "script-drift",
+  "version": "0.1.0",
+  "description": "Find README and GitHub Actions commands that still call npm scripts removed in your branch.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ricedum/script-drift.git"
+  },
+  "type": "module",
+  "bin": {
+    "script-drift": "bin/script-drift.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "keywords": [
+    "npm",
+    "git",
+    "readme",
+    "github-actions",
+    "ci"
+  ],
+  "dependencies": {
+    "yaml": "^2.9.1"
+  }
+}
